@@ -1,0 +1,89 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+  text-align: center;
+
+}
+
+/* Header */
+
+header {
+
+  background: #4CAF50;
+
+  color: white;
+
+  padding: 15px 0;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin: 0 15px;
+
+  font-weight: bold;
+
+}
+
+nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+/* Profile Image - Square */
+
+#profile img {
+
+  width: 250px;
+
+  height: 250px;
+
+  margin: 20px auto;
+
+  display: block;
+
+  object-fit: cover;
+
+  border: 5px solid #4CAF50;
+
+  border-radius: 0; /* Square shape */
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px 20px;
+
+}
+
+section h2 {
+
+  margin-bottom: 15px;
+
+  color: #4CAF50;
+
+}
